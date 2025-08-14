@@ -1,4 +1,4 @@
 <?php
-$newvar="this is my file";
+$newvar="this is my ne file";
 echo $newvar;
 ?>
